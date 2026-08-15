@@ -1,6 +1,8 @@
 # Wine Quality Classification — ML Assignment 2
 
-**BITS Pilani WILP · M.Tech AIML/DSE · Machine Learning**
+**BITS Pilani WILP · M.Tech AI/ML · Machine Learning**
+Name - Arnab Saha
+Bits id - 2025ac05020
 
 ---
 
@@ -48,8 +50,8 @@ Predict whether a wine is of **good quality** (quality score ≥ 6) or **bad qua
 
 ## Live Streamlit App Link
 
-<!-- Replace with your Streamlit Cloud URL after deployment -->
-`https://<your-app>.streamlit.app`
+
+`https://wine-quality-tester-ml-assignment2-hob9wek8kzxuxyhhqsbuce.streamlit.app/`
 
 ---
 
