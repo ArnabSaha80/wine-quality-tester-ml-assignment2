@@ -1,0 +1,11 @@
+# Git ignore for ML Assignment 2
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+.streamlit/secrets.toml
