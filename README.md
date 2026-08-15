@@ -97,11 +97,11 @@ streamlit run app.py
 
 | ML Model Name | Accuracy | AUC | Precision | Recall | F1 | MCC |
 |---|---|---|---|---|---|---|
-| Logistic Regression | — | — | — | — | — | — |
-| Decision Tree | — | — | — | — | — | — |
-| K-Nearest Neighbors | — | — | — | — | — | — |
-| Naive Bayes | — | — | — | — | — | — |
-| Random Forest (Ensemble) | — | — | — | — | — | — |
+| Logistic Regression | 0.7392 | 0.8057 | 0.7665 | 0.8457 | 0.8042 | 0.4214 |
+| Decision Tree | 0.7654 | 0.7486 | 0.8166 | 0.8117 | 0.8141 | 0.4961 |
+| K-Nearest Neighbors | 0.7562 | 0.8112 | 0.7843 | 0.8481 | 0.8149 | 0.4622 |
+| Naive Bayes | 0.6831 | 0.7445 | 0.7179 | 0.8226 | 0.7667 | 0.2861 |
+| Random Forest (Ensemble) | 0.8477 | 0.9084 | 0.8588 | 0.9089 | 0.8831 | 0.6673 |
 
 > Values are filled automatically after running `train_models.py` (see `model/metrics_summary.csv`).
 
